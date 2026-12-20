@@ -1,0 +1,11 @@
+node_modules
+.next
+.next-verify
+.git
+.env
+.env.*
+!.env.example
+.venv
+*.log
+README.md
+KAGGLE_WRITEUP.md
