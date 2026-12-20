@@ -2,7 +2,7 @@ import "./globals.css";
 import ThemeProvider from "@/components/ThemeProvider";
 
 export const metadata = {
-  title: "Satark — AI Scam Shield for India",
+  title: "Satark",
   description:
     "Check any suspicious screenshot, voice note, or message before money moves. Built at Gemini 4 Sprints • AI for India.",
 };
