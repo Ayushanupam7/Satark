@@ -4,7 +4,7 @@
 
 **Track:** _[Select the matching track on Kaggle before submitting]_  
 **GitHub Repository:** https://github.com/Ayushanupam7/Satark  
-**Live Project Link:** _[Paste live Cloud Run / Vercel / Firebase URL]_  
+**Live Project Link:** https://satark-183823381267.asia-south1.run.app  
 **Public Demo Video:** _[Paste public YouTube / Drive demo video URL]_
 
 ---

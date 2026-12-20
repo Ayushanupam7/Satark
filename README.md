@@ -3,7 +3,7 @@
 > **A multilingual AI agent that spots digital fraud before the money moves.**  
 > Built for **Gemini 4 Sprints — Pune Edition (AI for India)**.
 
-- **Live Project Link:** _[Add your deployed Cloud Run / Firebase URL here]_
+- **Live Project Link:** https://satark-183823381267.asia-south1.run.app
 - **Demo Video:** _[Add your public YouTube / Drive demo video URL here]_
 - **Kaggle Writeup:** _[Add your submitted Kaggle Writeup link here]_
 
