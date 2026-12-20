@@ -4,7 +4,7 @@
 > Built for **Gemini 4 Sprints — Pune Edition (AI for India)**.
 
 - **Live Project Link:** https://satark-183823381267.asia-south1.run.app
-- **Demo Video:** _[Add your public YouTube / Drive demo video URL here]_
+- **Demo Video:** https://youtu.be/NyX3WWFcFyY
 - **Kaggle Writeup:** _[Add your submitted Kaggle Writeup link here]_
 
 ---
