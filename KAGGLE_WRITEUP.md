@@ -3,7 +3,7 @@
 **Subtitle:** A multilingual AI agent that spots digital fraud across screenshots, voice notes, and regional chats before the money moves.
 
 **Track:** _[Select the matching track on Kaggle before submitting]_  
-**GitHub Repository:** _[Paste public GitHub repo URL]_  
+**GitHub Repository:** https://github.com/Ayushanupam7/satark-ai-scam-shield  
 **Live Project Link:** _[Paste live Cloud Run / Vercel / Firebase URL]_  
 **Public Demo Video:** _[Paste public YouTube / Drive demo video URL]_
 

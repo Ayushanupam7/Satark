@@ -41,7 +41,7 @@ Satark turns complex fraud detection into a calm, 4-step workflow any Indian cit
 ## Local Setup
 
 ```bash
-git clone https://github.com/<your-username>/satark-ai-scam-shield.git
+git clone https://github.com/Ayushanupam7/satark-ai-scam-shield.git
 cd satark-ai-scam-shield
 npm install
 cp .env.example .env
